@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use DMOIT, please cite the paper."
+title: "DMOIT: denoised multi-omics integration approach based on transformer multi-head self-attention mechanism"
+authors:
+  - family-names: Liu
+    given-names: Zhe
+  - family-names: Park
+    given-names: Taesung
+doi: 10.3389/fgene.2024.1488683
+date-released: 2024-12-10
+type: article
